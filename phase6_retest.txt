@@ -1,0 +1,12 @@
+# Nmap 7.95 scan initiated Sat May 23 15:35:40 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 21,23,445 -oN /home/wiame/security-audit/phase6_retest.txt 192.168.200.102
+Nmap scan report for 192.168.200.102
+Host is up (0.00055s latency).
+
+PORT    STATE    SERVICE      VERSION
+21/tcp  filtered ftp
+23/tcp  filtered telnet
+445/tcp filtered microsoft-ds
+MAC Address: 08:00:27:9B:86:FD (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat May 23 15:35:54 2026 -- 1 IP address (1 host up) scanned in 14.93 seconds
